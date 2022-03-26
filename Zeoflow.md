@@ -134,7 +134,7 @@ val transformations: List[Transformation[DataFrame]] = List(
   SparkSQLQueryProcessor("dataFrame2", "select *, 'abc' as newCol from dataFrame"),
   SparkSQLQueryProcessor("dataFrame3", "select DeviceId, newCol from dataFrame2"),
   SparkSQLQueryProcessor("dataFrame4", "select Common_DataPartnerID, Demographic_Country, Common_TS from dataFrame2"),
-  new TestProcessor2,
+  new CustomProcessor,
   SparkSQLQueryProcessor("dataFrame7", "select *, dummyFunc(newCol) as newCol2, sumFunc(newCol, random) as newCol3 from dataFrame6")
 )
 
